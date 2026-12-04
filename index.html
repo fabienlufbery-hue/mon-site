@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="asyt-tour.css">
 <link rel="icon" type="image/png" href="asyt-logo.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ASYT">
@@ -141,7 +142,7 @@ ASYT
 <main id="contenu" tabindex="-1">
 
   <!-- CHAPITRE 01 — INTRODUCTION -->
-  <section class="hero hero--centered" id="introduction">
+  <section class="hero hero--centered az-hero" id="introduction">
     <div class="container">
       <div class="hero-grid hero-grid--centered">
         <div class="hero-content">
@@ -157,10 +158,42 @@ ASYT
     </div>
   </section>
 
-  <!-- CHAPITRE 02 — LE CONSTAT : comparaison IA dans le cloud / ASYT en local -->
+  <!-- CHAPITRE 02 — ASYT PRODUCT TOUR / REAL WEBUI + ILLUSTRATIVE PANELS -->
+<section class="az-tour" id="decouvrir" aria-labelledby="az-heading">
+  <div class="az-track">
+    <div class="az-sticky">
+      <div class="az-shell">
+        <p class="az-eyebrow"><span>02 / 08</span> <span>DÉCOUVRIR ASYT</span></p>
+        <div class="az-window" data-step="0">
+          <div class="az-viewport">
+            <img class="az-screenshot" src="asyt-webui-en.webp" width="1000" height="540" alt="Interface ASYT localisée en anglais : sélecteur de modèle, navigation et champ de message." decoding="async" fetchpriority="high">
+            <div class="az-overlay az-privacy" data-panel="1" aria-hidden="true"><div class="az-privacy-icon"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="13" y="28" width="38" height="29" rx="8" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-width="2.5"/><path d="M22 28v-9a10 10 0 0 1 20 0v9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="40" r="3" fill="currentColor"/><path d="M32 43v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div><div><span class="az-kicker">LOCAL INFERENCE</span><strong class="az-big">Your data. Your device.</strong><p>No per-token API fee for local models.</p></div><div class="az-price"><strong>€0</strong><small>per-token API fees</small></div></div>
+<div class="az-overlay az-catalog" data-panel="2" aria-hidden="true"><div class="az-panel-head"><span>Model catalog</span><small>LOCAL MODELS</small></div><div class="az-model-grid"><div class="az-model"><span class="az-monogram">Q</span><div><strong>Qwen</strong><small>Model family</small></div><span class="az-local">LOCAL</span></div><div class="az-model"><span class="az-monogram">G</span><div><strong>Gemma</strong><small>Model family</small></div><span class="az-local">LOCAL</span></div><div class="az-model"><span class="az-monogram">D</span><div><strong>DeepSeek</strong><small>Model family</small></div><span class="az-local">LOCAL</span></div><div class="az-model"><span class="az-monogram">M</span><div><strong>Mistral</strong><small>Model family</small></div><span class="az-local">LOCAL</span></div></div><div class="az-panel-foot">Choose the model that fits your work.</div></div>
+<div class="az-overlay az-modules" data-panel="3" aria-hidden="true"><div class="az-panel-head"><span>Modules</span><small>ASYT</small></div><div class="az-module-grid"><div><div class="az-module"><span class="az-monogram" aria-hidden="true">▤</span><div><strong>RAG</strong><small>Documents & evidence</small></div></div><div class="az-module"><span class="az-monogram" aria-hidden="true">◎</span><div><strong>Internet</strong><small>Online research</small></div></div><div class="az-module"><span class="az-monogram" aria-hidden="true">◇</span><div><strong>Graph 3D</strong><small>Ontology & relationships</small></div></div><div class="az-module"><span class="az-monogram" aria-hidden="true">↻</span><div><strong>Automation</strong><small>Workflows & tasks</small></div></div></div><div class="az-graph-wrap"><span class="az-kicker">GRAPH 3D · ONTOLOGY</span><svg class="az-graph" viewBox="0 0 260 150" role="img" aria-label="Illustrative ontology graph"><defs><radialGradient id="az-node" cx=".28" cy=".2" r=".9"><stop offset="0" stop-color="#fffaf5"/><stop offset="1" stop-color="#b8a68a"/></radialGradient></defs><ellipse cx="130" cy="112" rx="104" ry="27" fill="none" stroke="#d3c4ac" stroke-dasharray="4 5" opacity=".8"/><ellipse cx="130" cy="75" rx="116" ry="43" fill="none" stroke="#d3c4ac" transform="rotate(-25 130 75)" opacity=".6"/><g stroke="#b8a68a" stroke-width="1.5" fill="none"><path d="M130 75L45 31M130 75L214 31M130 75L44 121M130 75L218 120M45 31L44 121M214 31L218 120"/></g><g fill="#fdf7f0" stroke="#b8a68a" stroke-width="1.5"><circle cx="45" cy="31" r="19"/><circle cx="214" cy="31" r="19"/><circle cx="44" cy="121" r="19"/><circle cx="218" cy="120" r="19"/></g><circle cx="130" cy="75" r="27" fill="url(#az-node)" stroke="#8c7358" stroke-width="1.5"/><g text-anchor="middle" fill="#1f1812" font-family="system-ui,sans-serif" font-size="9"><text x="45" y="34">Person</text><text x="214" y="34">Project</text><text x="44" y="124">Task</text><text x="218" y="123">File</text><text x="130" y="78" font-size="10">Knowledge</text></g></svg></div></div></div>
+<div class="az-overlay az-chat az-memory" data-panel="4" aria-hidden="true"><div class="az-panel-head"><span>New conversation</span><small>ILLUSTRATIVE</small></div><div class="az-message">Remember that I prefer concise answers with clear action points.<span class="az-message-check">✓</span></div><div class="az-memory-note"><span class="az-brain" aria-hidden="true">✦</span><div><strong>Memory</strong><small>Preference: concise answers with action points</small></div><span class="az-memory-status">Saved</span></div></div>
+<div class="az-overlay az-chat az-response" data-panel="5" aria-hidden="true"><div class="az-panel-head"><span>ASYT · Local model</span><small>ILLUSTRATIVE</small></div><div class="az-message az-short">Summarize my priorities for today.</div><div class="az-answer"><span class="az-monogram">A</span><div><strong>Here are your priorities:</strong><ol><li>Review your open tasks.</li><li>Identify the most urgent deadline.</li><li>Plan your next action.</li></ol><small>Response adapted to your saved preference.</small></div></div></div>
+          </div>
+        </div>
+        <div class="az-meter" aria-hidden="true"><span class="is-current"></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="az-copy">
+          <article class="az-step is-current" data-az-step="0"><span class="az-index">01 / 06</span><h2 id="az-heading">L’interface ASYT</h2><p>Votre espace de travail, à portée de main.</p></article>
+<article class="az-step" data-az-step="1"><span class="az-index">02 / 06</span><h3>Vos données restent les vôtres.</h3><p>Les modèles compatibles s’exécutent sur votre matériel. Aucun coût d’API par token pour l’inférence locale ; matériel, électricité et éventuels services externes restent à votre charge.</p></article>
+<article class="az-step" data-az-step="2"><span class="az-index">03 / 06</span><h3>Le choix du modèle vous appartient.</h3><p>Explorez les familles Qwen, Gemma, DeepSeek, Mistral et d’autres modèles selon leur disponibilité, leur licence et votre matériel.</p></article>
+<article class="az-step" data-az-step="3"><span class="az-index">04 / 06</span><h3>Une IA qui va plus loin.</h3><p>RAG pour les documents, Internet pour les recherches en ligne, Graph 3D pour visualiser les relations de l’ontologie, et automatisation pour les workflows.</p></article>
+<article class="az-step" data-az-step="4"><span class="az-index">05 / 06</span><h3>Une mémoire qui vous accompagne.</h3><p>Enregistrez des préférences utiles et retrouvez-les dans les échanges suivants, selon vos réglages de mémoire.</p></article>
+<article class="az-step" data-az-step="5"><span class="az-index">06 / 06</span><h3>Une réponse qui vous ressemble.</h3><p>L’assistant peut tenir compte du contexte et des préférences mémorisées pour produire une réponse adaptée. Le scénario affiché est un exemple illustratif.</p></article>
+        </div>
+        <p class="az-caption">Capture produit localisée en anglais. Panneaux fonctionnels et conversation illustratifs ; les écrans réels peuvent varier.</p>
+        <p class="az-scroll" aria-hidden="true">Défiler pour découvrir <span>↓</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- CHAPITRE 03 — LE CONSTAT : comparaison IA dans le cloud / ASYT en local -->
   <section class="cvl" id="constat">
     <div class="container">
-      <span class="chapter-tag" aria-hidden="true">02 / 08</span>
+      <span class="chapter-tag" aria-hidden="true">03 / 08</span>
 
       <header class="cvl-head reveal">
         <h2 class="cvl-title">Et si vos données restaient chez vous&nbsp;?</h2>
@@ -306,68 +339,6 @@ ASYT
           <p>Exécutez votre intelligence artificielle sur votre propre matériel.</p>
         </li>
       </ul>
-    </div>
-  </section>
-
-  <!-- CHAPITRE 03 — UNE SEULE INTERFACE (capture réelle, défilement narratif) -->
-  <section class="sx sx--light sx-ui" id="decouvrir">
-    <div class="container">
-      <span class="chapter-tag" aria-hidden="true">03 / 08</span>
-      <header class="sx-head sx-head--center reveal">
-        <h2 class="sx-title"><span class="sx-line">Une seule interface.</span> <span class="sx-line"><span class="sx-mark">Votre intelligence en action.</span></span></h2>
-        <p class="sx-lead">ASYT rassemble la conversation avec l'IA et la recherche dans vos documents au sein d'une même fenêtre, avec des modèles exécutés sur votre matériel.</p>
-      </header>
-    </div>
-
-    <div class="sx-ui-track">
-      <div class="sx-ui-sticky">
-        <div class="container">
-          <div class="sx-ui-scene">
-            <div class="sx-ui-glow" aria-hidden="true"></div>
-            <figure class="sx-ui-window">
-              <div class="sx-ui-bar" aria-hidden="true">
-                <span class="sx-ui-dots"><i></i><i></i><i></i></span>
-                <span class="sx-ui-name"><img src="asyt-emblem.svg" alt="" width="14" height="15">ASYT</span>
-              </div>
-              <div class="sx-ui-viewport">
-                <div class="sx-ui-zoom">
-                  <img src="interface-asyt.png"
-                       alt="Capture d'écran de l'interface ASYT IA&nbsp;: menu latéral (nouvelle conversation, recherche, notes, espace de travail, dossiers, conversations), sélecteur de modèle et champ de saisie d'une conversation."
-                       width="1919" height="893" decoding="async">
-                  <span class="sx-ui-focus sx-ui-focus--nav" aria-hidden="true"></span>
-                  <span class="sx-ui-focus sx-ui-focus--model" aria-hidden="true"></span>
-                  <span class="sx-ui-focus sx-ui-focus--input" aria-hidden="true"></span>
-                </div>
-              </div>
-            </figure>
-            <ol class="sx-ui-steps">
-              <li class="sx-ui-step is-active" style="--k:1">
-                <span class="sx-ui-step-num">01 / 03</span>
-                <h3>Tout au même endroit</h3>
-                <p>Conversations, recherche, notes et espace de travail réunis dans une seule application.</p>
-              </li>
-              <li class="sx-ui-step" style="--k:2">
-                <span class="sx-ui-step-num">02 / 03</span>
-                <h3>Navigation</h3>
-                <p>Le menu latéral ouvre une nouvelle conversation, la recherche, les notes ou l'espace de travail.</p>
-              </li>
-              <li class="sx-ui-step" style="--k:3">
-                <span class="sx-ui-step-num">03 / 03</span>
-                <h3>Modèle et demande</h3>
-                <p>Choisissez le modèle à utiliser, puis formulez votre demande dans la zone de saisie.</p>
-              </li>
-            </ol>
-            <p class="sx-ui-caption">Capture d'écran d'une version de l'interface ASYT. L'interface peut évoluer selon les versions.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="container sx-ui-after">
-      <a href="services.html" class="btn btn-primary reveal">
-        Explorer les fonctionnalités
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
     </div>
   </section>
 
@@ -777,5 +748,6 @@ ASYT
 </footer>
 
 <script src="script.js"></script>
+<script src="asyt-tour.js"></script>
 </body>
 </html>
