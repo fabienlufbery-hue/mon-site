@@ -76,3 +76,41 @@
 .az-tour .az-shell{position:relative;z-index:2}
 .az-tour .az-graph{filter:drop-shadow(0 6px 6px rgba(74,63,51,.12))}
 @media(max-width:390px){.az-module small{font-size:.7em}.az-module .az-monogram{width:18px;height:18px;font-size:.95em}.az-module{padding:3px}.az-graph-wrap .az-kicker{font-size:.62em}.az-overlay.az-response{padding:6px}.az-answer{font-size:.92em}.az-chat .az-panel-head{padding-bottom:3px;margin-bottom:3px}}
+
+/* Full-screen product storytelling. */
+.az-tour.az-motion{padding:0;background:var(--az-cream)}
+.az-tour.az-motion::before{display:none}
+.az-tour.az-motion .az-track{height:620vh;height:620svh}
+.az-tour.az-motion .az-sticky{position:sticky;top:var(--az-header,76px);height:calc(100vh - var(--az-header,76px));height:calc(100svh - var(--az-header,76px));min-height:0;display:block;padding:0;overflow:clip}
+.az-tour.az-motion .az-shell{width:100%;max-width:none;height:100%;margin:0;padding:0 clamp(6px,1vw,18px) clamp(8px,1vh,14px);display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,22%);grid-template-rows:minmax(0,1fr) auto auto;column-gap:clamp(12px,2vw,32px);row-gap:5px;text-align:left}
+.az-tour.az-motion .az-eyebrow{display:none}
+.az-tour.az-motion .az-window{grid-column:1/-1;grid-row:1;width:100%;max-width:none;height:100%;min-height:0;margin:0;padding:0;border-radius:clamp(8px,1.3vw,20px);background:#faf5ee;box-shadow:0 12px 40px rgba(74,63,51,.12);overflow:hidden;align-self:stretch}
+.az-tour.az-motion .az-viewport{width:100%;height:100%;aspect-ratio:auto;border-radius:inherit}
+.az-tour.az-motion .az-screenshot{position:absolute;left:0;top:0;width:var(--az-w,100%);height:var(--az-h,100%);object-fit:contain;transform:translate3d(var(--az-x,0px),var(--az-y,0px),0) scale(var(--az-scale,1));transform-origin:0 0}
+.az-tour.az-motion .az-copy{grid-column:1;grid-row:2;max-width:none;width:100%;margin:0;min-height:0;padding:5px 0 0;align-items:start}
+.az-tour.az-motion .az-step{text-align:left}
+.az-tour.az-motion .az-step h2,.az-tour.az-motion .az-step h3{font-size:clamp(22px,2.4vw,36px);margin:2px 0 3px}
+.az-tour.az-motion .az-step p{max-width:100%;margin:0;font-size:clamp(12px,1.12vw,16px);line-height:1.35}
+.az-tour.az-motion .az-meter{grid-column:2;grid-row:2;margin:0;align-self:center;justify-content:flex-end;gap:6px}
+.az-tour.az-motion .az-meter span{width:clamp(12px,2vw,34px);height:4px;transition:background .2s}
+.az-tour.az-motion .az-caption{grid-column:1;grid-row:3;max-width:none;margin:0;font-size:10px;line-height:1.25}
+.az-tour.az-motion .az-scroll{grid-column:2;grid-row:3;text-align:right;margin:0;align-self:end;font-size:10px;line-height:1.25}
+.az-tour.az-motion .az-overlay{font-size:clamp(14px,1.6vw,23px);padding:clamp(16px,2.8vw,42px);border-radius:clamp(12px,1.5vw,25px)}
+.az-tour.az-motion .az-privacy{width:78%;max-width:1150px}
+.az-tour.az-motion .az-privacy-icon{width:clamp(60px,9vw,145px)}
+.az-tour.az-motion .az-big{font-size:clamp(22px,3.3vw,54px)}
+.az-tour.az-motion .az-price strong{font-size:clamp(42px,6.5vw,108px)}
+.az-tour.az-motion .az-catalog{top:50%;left:50%;transform:translate(-50%,-50%);width:73%;max-width:1120px}
+.az-tour.az-motion .az-model-grid{gap:clamp(8px,1vw,18px)}
+.az-tour.az-motion .az-model,.az-tour.az-motion .az-module{padding:clamp(9px,1.35vw,22px);gap:clamp(8px,1vw,16px);border-radius:12px}
+.az-tour.az-motion .az-monogram{width:clamp(34px,4.2vw,65px);height:clamp(34px,4.2vw,65px);border-radius:12px}
+.az-tour.az-motion .az-modules{width:83%;max-width:1320px}
+.az-tour.az-motion .az-module-grid{gap:clamp(10px,1.5vw,25px)}
+.az-tour.az-motion .az-graph{max-height:min(34vh,340px)}
+.az-tour.az-motion .az-chat{width:76%;max-width:1120px}
+.az-tour.az-motion .az-message,.az-tour.az-motion .az-answer,.az-tour.az-motion .az-memory-note{padding:clamp(10px,1.5vw,24px)}
+.az-tour.az-motion .az-message{padding-right:clamp(20px,3vw,44px)}
+.az-tour.az-motion .az-panel-head{padding-bottom:clamp(8px,1vw,16px);margin-bottom:clamp(8px,1vw,18px)}
+@media(max-height:780px) and (min-width:761px){.az-tour.az-motion .az-overlay{font-size:clamp(13px,1.35vw,19px);padding:clamp(10px,1.5vw,24px)}.az-tour.az-motion .az-module{padding:clamp(5px,.65vw,12px)}.az-tour.az-motion .az-monogram{width:clamp(28px,3vw,46px);height:clamp(28px,3vw,46px)}.az-tour.az-motion .az-message,.az-tour.az-motion .az-answer,.az-tour.az-motion .az-memory-note{padding:10px 18px}}
+@media(max-width:760px){.az-tour.az-motion .az-shell{padding:0 6px 9px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) auto auto auto;gap:5px 8px}.az-tour.az-motion .az-window{grid-row:1}.az-tour.az-motion .az-copy{grid-column:1/-1;grid-row:3;padding:0 8px}.az-tour.az-motion .az-meter{grid-column:1;grid-row:2;justify-content:flex-start;padding-left:8px;gap:5px}.az-tour.az-motion .az-meter span{width:19px;height:3px}.az-tour.az-motion .az-scroll{grid-column:2;grid-row:2;padding-right:8px}.az-tour.az-motion .az-caption{grid-column:1/-1;grid-row:4;padding:0 8px;font-size:9px}.az-tour.az-motion .az-step h2,.az-tour.az-motion .az-step h3{font-size:clamp(21px,5.5vw,30px)}.az-tour.az-motion .az-step p{font-size:12px;line-height:1.4}.az-tour.az-motion .az-overlay{font-size:clamp(12px,3.5vw,16px);padding:12px;border-radius:14px;max-width:none;width:93%}.az-tour.az-motion .az-privacy{gap:8px}.az-tour.az-motion .az-big{font-size:clamp(17px,4.8vw,24px)}.az-tour.az-motion .az-privacy-icon{width:44px}.az-tour.az-motion .az-price strong{font-size:34px}.az-tour.az-motion .az-model,.az-tour.az-motion .az-module{padding:7px;gap:6px}.az-tour.az-motion .az-monogram{width:28px;height:28px;border-radius:7px}.az-tour.az-motion .az-model-grid,.az-tour.az-motion .az-module-grid{gap:6px}.az-tour.az-motion .az-graph{max-height:180px}.az-tour.az-motion .az-message,.az-tour.az-motion .az-answer,.az-tour.az-motion .az-memory-note{padding:10px}.az-tour.az-motion .az-message{padding-right:20px}.az-tour.az-motion .az-memory-status{font-size:.68em}}
+@media(max-width:360px){.az-tour.az-motion .az-module-grid{grid-template-columns:1fr}.az-tour.az-motion .az-graph{max-height:95px}.az-tour.az-motion .az-overlay{font-size:12px;padding:8px}.az-tour.az-motion .az-module{padding:4px}.az-tour.az-motion .az-monogram{width:23px;height:23px}}
